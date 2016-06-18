@@ -8,7 +8,8 @@
 
 ## Trello
 
-- [ ] Definir padrão de card para issues do bitbucket
-- [ ] Definir etiqueta para issues do bitbucket
-- [ ] Corrigir área Card->Lists
-- [ ] Criar área para Cards
+- [x] Definir padrão de card para issues do bitbucket
+- [x] Definir etiqueta para issues do bitbucket
+- [x] Corrigir área Card->Lists
+- [x] Criar área para Cards
+- [ ] Atribuir um valor para todas as etiquetas
